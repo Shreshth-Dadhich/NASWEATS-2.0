@@ -33,8 +33,8 @@ output are Git-ignored. Run npm commands in `website/`, and Python commands at
 the repository root. The optional API Dockerfile uses that root as its context.
 
 A local Git tag, `earthsignal-before-reorganization`, identifies the state before
-these moves. The separately preserved Desktop V1, V2 and Final backups remain
-outside this repository and were not modified.
+these moves. The Desktop `EarthSignal Final.zip` and `EarthSignal Final.json`
+preserve the approved original Final snapshot separately from this repository.
 
 ## Reorganization checks
 
@@ -61,5 +61,8 @@ Installed dependencies, asset staging, build output, test reports and interprete
 caches are reproducible working files rather than final source. They can be
 recreated using the installation, build and validation commands in the README.
 The `earthsignal-before-cleanup-20261205` Git tag preserves the pre-cleanup source
-state. The separate original workspace and Desktop V1/V2/Final backups remain
-preserved.
+state. On 2026-12-05 the user explicitly requested removal of the older V1/V2
+backups, superseded workspace and leftover draft packages. The maintained
+project, the Desktop Final ZIP/manifest and the exact local `EarthSignal-Final`
+Git tag remain available. The old workspace's Final tag was copied into this repository
+before that workspace was removed.

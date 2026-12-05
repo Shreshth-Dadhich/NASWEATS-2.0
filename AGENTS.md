@@ -8,5 +8,9 @@ Scientific files are canonical in data/; website/.generated/public is disposable
 staging assembled by website/scripts/prepare-assets.mjs. Preserve public URLs.
 Python imports use analysis.data_processing, analysis.statistical_analysis and
 website.api. Run Python commands from the repository root.
-Do not modify the separate original earthsignal workspace or V1/V2/Final archives.
+Preserve the current project and Desktop EarthSignal Final.zip / EarthSignal Final.json.
+On 2026-12-05 the user explicitly requested deleting V1/V2 and obsolete project
+leftovers. Those older physical backups and the superseded earthsignal workspace
+are no longer retained. The exact EarthSignal-Final Git restore tag is preserved
+in the local repository. Do not recreate obsolete versions without a user request.
 Never commit NASA credentials, Earthdata tokens, .env files or installed dependencies.
