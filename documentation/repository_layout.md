@@ -19,7 +19,8 @@ preserved while code and research material are grouped by purpose.
 | `main_data_analysis_jupyter_export.py` | `analysis/data_processing/supplied/study_notebook_export.py` |
 | Public NASA/cache/study assets | `data/processed/` |
 | Supplied study PNGs | `data/figures/arabian-dust/` |
-| Source specifications and editorial reference | `documentation/sources/` |
+| Supplied study specification | `data/processed/study/integration-spec.md` |
+| Editorial reference | `documentation/sources/` |
 | Architecture, audits and earlier technical notes | `documentation/technical/` |
 
 The two contributed analysis scripts are preserved as received. Historical
@@ -46,3 +47,19 @@ outside this repository and were not modified.
 - Development HTTP checks, production preview and Cloudflare deployment dry run.
 
 The live Cloudflare deployment remains reachable at its existing URL.
+
+## Final source folder
+
+The maintained project is the single `EarthSignal by NASWEATS 2.0` folder.
+It contains the website source, analysis, scientific assets, documentation and
+licenses. Obsolete map/build/relay helpers, superseded setup/design notes and
+byte-identical duplicate study ZIP/specification copies have been removed.
+The study archive and specification used by research exports remain in
+`data/processed/study/`.
+
+Installed dependencies, asset staging, build output, test reports and interpreter
+caches are reproducible working files rather than final source. They can be
+recreated using the installation, build and validation commands in the README.
+The `earthsignal-before-cleanup-20261205` Git tag preserves the pre-cleanup source
+state. The separate original workspace and Desktop V1/V2/Final backups remain
+preserved.

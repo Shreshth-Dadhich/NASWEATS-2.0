@@ -66,6 +66,6 @@ in `analysis/validation/`. Supplied reference code is in
 path/input review before execution. Research exports retain source identities,
 coverage, processing notes, selections and original supplied files.
 
-Sources: [supplied integration specification](sources/EarthSignal_NASA_ZIP_Integration_Spec.md),
+Sources: [supplied integration specification](../data/processed/study/integration-spec.md),
 [study manifest](../data/processed/study/manifest.json),
 [validation report](../data/processed/study/validation-report.json).

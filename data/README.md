@@ -9,11 +9,15 @@ bytes, source attribution and hashes intact.
 | `processed/nasa/` | NASA ready grids, original responses, lake/GRACE products and metadata | `/data/` |
 | `processed/study/` | Supplied processed study tables, browser JSON, archive and manifest | `/studies/arabian-dust/` |
 | `figures/arabian-dust/` | Eight supplied PNG figures | `/studies/arabian-dust/figures/` |
-| `processed/source_archives/` | Separately contributed source archive from the original repository root | Not automatically published |
 
 `processed/catalog-verification.json` is published as
 `/catalog-verification.json`. `processed/power-reference.json` is retained for
 independent statistical parity checks, not added to the public asset tree.
+
+The original supplied study archive is retained at
+`processed/study/frontend_data.zip`, and its specification is retained at
+`processed/study/integration-spec.md`. Research exports use these canonical
+copies; byte-identical duplicate copies have been removed.
 
 `website/scripts/prepare-assets.mjs` assembles the unchanged public paths in the
 ignored `website/.generated/public/` tree. Only build output/staging is generated;

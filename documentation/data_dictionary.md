@@ -37,7 +37,7 @@ Source identifiers and units below come from the unchanged supplied manifest. An
 - data/figures/arabian-dust/: eight original PNG research figures.
 - data/processed/cache/: NASA public starter grids and preserved raw responses.
 - data/processed/nasa/: compressed ready grids, source responses, GRACE/lake products and metadata.
-- data/processed/source_archives/: the separately contributed repository-root archive, preserved.
+- data/processed/study/integration-spec.md: the supplied study specification, retained alongside its manifest and archive.
 
 ## Table keys and statistical columns
 
